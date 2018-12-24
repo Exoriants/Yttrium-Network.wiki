@@ -10,3 +10,6 @@ Note: Vous ne pouvez pas coller deux tuyaux de la même couleur, sinon les items
 **Utilisation:**  
 Placez les items que vous voulez envoyer dans le coffre d'entré et alimenter le piston collant, les items seront alors envoyé dans le coffre de sortie à chaque impulsion.  
 ![](https://nsa39.casimages.com/img/2018/12/24/181224104019576377.png)  
+
+Vous pouvez aussi mettre un filtre pour un type d'item directement à l'entré du tuyaux en marquant sur la troisième ligne son ID chiffré, là ce tuyau ne laissera passer que la canne à sucre.  
+![](https://nsa39.casimages.com/img/2018/12/24/181224040239786595.png)
