@@ -1,1 +1,1 @@
-Bienvenue sur le Wiki d'Yttrium-Network, ici vous pourrez trouver et re-trouver toutes les fonctionnalités disponnible sur notre serveur ! 
+Bienvenue sur le Wiki d'Yttrium-Network, ici vous pourrez trouver et re-trouver toutes les fonctionnalités disponible sur notre serveur ! 
