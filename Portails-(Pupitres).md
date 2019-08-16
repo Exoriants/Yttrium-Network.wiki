@@ -17,6 +17,6 @@ Pour les utiliser, faites clique droit sur l'un et vous serez téléporté sur l
 
 Si vous placez plus de 2 pupitres avec le même livre, vous serez téléporté sur un pupitre aléatoire.
 
-Rappel du craft du pupitre:
+**Rappels:**
 
-![](https://zupimages.net/up/19/33/6cs8.png)
+![](https://zupimages.net/up/19/33/6cs8.png)![](https://zupimages.net/up/19/33/wp66.png)
