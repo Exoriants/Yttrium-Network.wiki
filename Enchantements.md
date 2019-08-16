@@ -1,0 +1,1 @@
+Vous pouvez voir ici la liste de tout les enchantements obtenables sur notre serveur.
