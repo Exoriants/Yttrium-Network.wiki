@@ -4,7 +4,7 @@ Accédez aux différentes page dans le menu de droite.
 
 Ce Wiki s'adresse à tout type de joueurs,les vétérans comme les nouveaux c'est pourquoi beaucoup de choses sont détaillées et peuvent parfois sembler inutiles.
 
-Ce Wiki sera souvent mis à jour donc n'hésitez pas à venir de temps en temps.
+Il y aura souvent des mise à jour donc n'hésitez pas à venir de temps en temps.
 
 
 
