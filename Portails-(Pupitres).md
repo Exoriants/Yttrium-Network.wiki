@@ -15,6 +15,8 @@ Pour les utiliser, faites clique droit sur l'un et vous serez téléporté sur l
 
 **Informations:**
 
+La téléportation vous coûtera 1 Livre.
+Il n'y a pas de temps entre chaque utilisation.
 Si vous placez plus de 2 pupitres avec le même livre, vous serez téléporté sur un pupitre aléatoire.
 
 **Rappels:**
