@@ -6,5 +6,23 @@ Les métiers sont une des principales sources de revenue, vous devez donc les ch
 * **_/jobs leave all_** Quitter tout vos métiers
 * **_/jobs stats_** Voir votre niveau de métier
 
+### **Liste des métiers:**
+
+* **Bûcheron**
+* **Mineur**
+* **Maçon**
+* **Paysagiste**
+* **Fermier**
+* **Chasseur**
+* **Explorateur**
+* **Artisan**
+* **Pêcheur**
+* **Forgeron**
+* **Alchimiste**
+* **Enchanteur**
+* **Commerçant**
+* **Cuisinier**
+* **Mercenaire**
+
 ### **Informations:**                                                                                                            
 Au début de votre aventure vous pouvez avoir jusqu'à **2 métiers**, vous pourrez en débloquer plus au fil de votre aventure.
