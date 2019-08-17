@@ -7,4 +7,4 @@ Les métiers sont une des principales sources de revenue, vous devez donc les ch
 * **_/jobs stats_** Voir votre niveau de métier
 
 ### **Informations:**                                                                                                            
-Au début de votre aventure vous pouvez avoir jusqu'à **2 métiers**, si vous monter en ranks vous pourrez en débloquer plus.
+Au début de votre aventure vous pouvez avoir jusqu'à **2 métiers**, vous pourrez en débloquer plus au fil de votre aventure.
