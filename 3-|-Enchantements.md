@@ -12,7 +12,7 @@ Vous pourrez constater que l'interface de la table d'enchantement et de l'enclum
 
 ![](https://zupimages.net/up/19/33/m60l.png)
 
-### **Liste des enchantement:** (92 enchantements)
+### **Liste des enchantements:** (92 enchantements)
 
 * **Angler** | Canne à pêche | Level 1-5 | Capture un poisson supplémentaire par level.
 
