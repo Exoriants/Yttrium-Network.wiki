@@ -13,3 +13,9 @@ Voici quelques exemples de ce que vous pouvez obtenir:
 ![](https://zupimages.net/up/19/33/tj2a.png)
 ![](https://zupimages.net/up/19/33/7qs4.png)
 ![](https://zupimages.net/up/19/33/j4q8.png)
+
+### **Informations:**
+
+Vous pouvez trouver ces blocs dans la nature ou en faisant des achievements, events, en tuant des entités,...
+
+Vous pouvez récupérer les blocs avec l'enchantement "Silk Toutch".
