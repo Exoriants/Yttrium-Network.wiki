@@ -1,6 +1,6 @@
 Les Claims vous permettez de sécuriser vos constructions en évitant que d'autres joueurs les détruisent ou vole dans vos coffres.
 
-**Commandes:**  
+### **Commandes:**  
 * _**/kit claim**_ Donne l'outil de Claim.  
 * _**/trust [PSEUDO]**_ Ajoute un joueur à votre Claim.  
 * _**/containertrust [PSEUDO]**_ Comme _/trust_ sauf que le joueur n'aura accès qu'aux coffres et portes.
@@ -12,7 +12,7 @@ Les Claims vous permettez de sécuriser vos constructions en évitant que d'autr
 * _**/claimlist**_ Donne la liste de tout vos Claims.   
 * _**/claimexplosion**_ Active la TNT dans votre Claim. 
 
-**Utilisation:**   
+### **Utilisation:**   
 Pour l'exemple disons que nous voulons Claim la zone en granite, pour cela prenez l'outil de Claim et faites **clique droit** sur les blocs orange. Visuellement vous verrez des blocs de diamants là ou vous cliquez avec l'outil, quand vous aurez fini, la zone que vous aurez claim sera délimité par des blocs d'or.  
 ![](https://nsa39.casimages.com/img/2018/12/24/181224034401844926.png)
 
