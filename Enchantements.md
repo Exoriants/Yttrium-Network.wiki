@@ -12,7 +12,7 @@ Enclume:
 
 ![](https://zupimages.net/up/19/33/m60l.png)
 
-### **Liste des enchantement:**
+### **Liste des enchantement:** (92 enchantements)
 
 * **Angler** | Canne à pêche | Level 1-5 | Capture un poisson supplémentaire par level.
 
