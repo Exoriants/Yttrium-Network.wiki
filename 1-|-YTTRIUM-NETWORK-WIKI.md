@@ -6,6 +6,8 @@ Ce Wiki s'adresse à tout type de joueurs,les vétérans comme les nouveaux c'es
 
 Il y aura souvent des mise à jour donc n'hésitez pas à venir de temps en temps.
 
+Pour voir les projets en cour n'hésitez pas à consulter le Trello :_https://trello.com/b/wBKtvlOD/yttrium_
+
 
 
 ### Mise en forme d'un article:
